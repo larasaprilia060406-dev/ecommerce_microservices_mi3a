@@ -1,0 +1,19 @@
+# Environment
+.env
+**/.env
+
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Laravel
+**/storage/*.key
+**/bootstrap/cache/*.php
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
